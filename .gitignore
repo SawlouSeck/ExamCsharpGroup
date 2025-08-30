@@ -1,0 +1,11 @@
+# Fichiers Visual Studio
+.vs/
+*.user
+*.suo
+
+# Dossiers de build
+bin/
+obj/
+
+# Packages NuGet
+packages/

@@ -1,0 +1,133 @@
+﻿@model AspNetFoaD2025.Models.UserColis
+
+@{
+    ViewBag.Title = "Supprimer un utilisateur colis";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg rounded-3">
+        <div class="card-header bg-danger text-white">
+            <h3 class="mb-0">⚠️ Supprimer un utilisateur colis</h3>
+        </div>
+        <div class="card-body">
+            <p class="text-warning fw-bold">Êtes-vous sûr de vouloir supprimer cet utilisateur ? Cette action est irréversible.</p>
+
+            <div class="mb-3">
+                <strong>@Html.DisplayNameFor(model => model.NomUserColis):</strong> @Html.DisplayFor(model => model.NomUserColis)
+            </div>
+            <div class="mb-3">
+                <strong>@Html.DisplayNameFor(model => model.PrenomUserColis):</strong> @Html.DisplayFor(model => model.PrenomUserColis)
+            </div>
+            <div class="mb-3">
+                <strong>@Html.DisplayNameFor(model => model.EmailUserColis):</strong> @Html.DisplayFor(model => model.EmailUserColis)
+            </div>
+            <div class="mb-3">
+                <strong>@Html.DisplayNameFor(model => model.AdresseUserColis):</strong> @Html.DisplayFor(model => model.AdresseUserColis)
+            </div>
+            <div class="mb-3">
+                <strong>@Html.DisplayNameFor(model => model.StatutUserColis):</strong> @Html.DisplayFor(model => model.StatutUserColis)
+            </div>
+            <div class="mb-3">
+                <strong>@Html.DisplayNameFor(model => model.CniUserColis):</strong> @Html.DisplayFor(model => model.CniUserColis)
+            </div>
+            <div class="mb-3">
+                <strong>@Html.DisplayNameFor(model => model.TelUserColis):</strong> @Html.DisplayFor(model => model.TelUserColis)
+            </div>
+
+            @using (Html.BeginForm())
+            {
+                @Html.AntiForgeryToken()
+                <div class="d-flex justify-content-between mt-4">
+                    <a href="@Url.Action("Index", "UserColis")" class="btn btn-secondary">
+                        ⬅ Retour à la liste
+                    </a>
+                    <button type="submit" class="btn btn-danger">
+                        🗑 Supprimer
+                    </button>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+
+@*@model AspNetFoaD2025.Models.UserColis
+
+    @{
+        ViewBag.Title = "Delete";
+    }
+
+    <h2>Delete</h2>
+
+    <h3>Are you sure you want to delete this?</h3>
+    <div>
+        <h4>UserColis</h4>
+        <hr />
+        <dl class="dl-horizontal">
+            <dt>
+                @Html.DisplayNameFor(model => model.NomUserColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.NomUserColis)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.PrenomUserColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.PrenomUserColis)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.EmailUserColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.EmailUserColis)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.AdresseUserColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.AdresseUserColis)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.StatutUserColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.StatutUserColis)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.CniUserColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.CniUserColis)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.TelUserColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.TelUserColis)
+            </dd>
+
+        </dl>
+
+        @using (Html.BeginForm()) {
+            @Html.AntiForgeryToken()
+
+            <div class="form-actions no-color">
+                <input type="submit" value="Delete" class="btn btn-default" /> |
+                @Html.ActionLink("Back to List", "Index")
+            </div>
+        }
+    </div>*@

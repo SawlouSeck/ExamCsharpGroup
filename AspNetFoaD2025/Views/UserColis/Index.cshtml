@@ -1,0 +1,95 @@
+﻿@model IEnumerable<AspNetFoaD2025.Models.UserColis>
+
+@{
+    ViewBag.Title = "Liste des Utilisateurs Colis";
+}
+
+<div class="container mt-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold text-primary">
+            <i class="bi bi-people-fill"></i> Gestion des Utilisateurs Colis
+        </h2>
+
+        <a href="@Url.Action("Create")" class="btn btn-success shadow-sm">
+            <i class="bi bi-plus-circle"></i> Ajouter un utilisateur
+        </a>
+    </div>
+    <!-- Message de succès -->
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div id="success-alert" class="alert alert-success alert-dismissible fade show" role="alert">
+            @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    <div class="card shadow-lg rounded-4">
+        <div class="card-body">
+            <table class="table table-hover align-middle text-center">
+                <thead class="table-dark">
+                    <tr>
+                        <th>@Html.DisplayNameFor(model => model.NomUserColis)</th>
+                        <th>@Html.DisplayNameFor(model => model.PrenomUserColis)</th>
+                        <th>@Html.DisplayNameFor(model => model.EmailUserColis)</th>
+                        <th>@Html.DisplayNameFor(model => model.AdresseUserColis)</th>
+                        <th>@Html.DisplayNameFor(model => model.StatutUserColis)</th>
+                        <th>@Html.DisplayNameFor(model => model.CniUserColis)</th>
+                        <th>@Html.DisplayNameFor(model => model.TelUserColis)</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@Html.DisplayFor(modelItem => item.NomUserColis)</td>
+                            <td>@Html.DisplayFor(modelItem => item.PrenomUserColis)</td>
+                            <td>@Html.DisplayFor(modelItem => item.EmailUserColis)</td>
+                            <td>@Html.DisplayFor(modelItem => item.AdresseUserColis)</td>
+                            <td>
+                                @if (item.StatutUserColis == "Actif")
+                                {
+                                    <span class="badge bg-success">Actif</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-danger">Inactif</span>
+                                }
+                            </td>
+                            <td>@Html.DisplayFor(modelItem => item.CniUserColis)</td>
+                            <td>@Html.DisplayFor(modelItem => item.TelUserColis)</td>
+                            <td>
+                                <a href="@Url.Action("Edit", new { id=item.IdUserColis })" class="btn btn-sm btn-warning">
+                                    <i class="bi bi-pencil-square"></i> Modifier
+                                </a>
+                                <a href="@Url.Action("Details", new { id=item.IdUserColis })" class="btn btn-sm btn-info text-white">
+                                    <i class="bi bi-eye"></i> Détails
+                                </a>
+                                <a href="@Url.Action("Delete", new { id=item.IdUserColis })" class="btn btn-sm btn-danger">
+                                    <i class="bi bi-trash"></i> Supprimer
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Faire disparaître le message de succès après 3 secondes
+        window.setTimeout(function () {
+            var alert = document.getElementById('success-alert');
+            if (alert) {
+                alert.classList.remove('show');
+                alert.classList.add('fade');
+                setTimeout(function () {
+                    alert.remove();
+                }, 500);
+            }
+        }, 3000);
+    </script>
+
+ }

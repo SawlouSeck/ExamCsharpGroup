@@ -1,0 +1,119 @@
+﻿@model AspNetFoaD2025.Models.Colis
+
+@{
+    ViewBag.Title = "Détails du Colis";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg rounded-3">
+        <div class="card-header bg-info text-white">
+            <h3 class="mb-0">📦 Détails du Colis</h3>
+        </div>
+        <div class="card-body">
+            <dl class="row mb-0">
+                <dt class="col-sm-3 fw-bold text-secondary">
+                    @Html.DisplayNameFor(model => model.LibelleColis)
+                </dt>
+                <dd class="col-sm-9">
+                    @Html.DisplayFor(model => model.LibelleColis)
+                </dd>
+
+                <dt class="col-sm-3 fw-bold text-secondary">
+                    @Html.DisplayNameFor(model => model.DescriptionColis)
+                </dt>
+                <dd class="col-sm-9">
+                    @Html.DisplayFor(model => model.DescriptionColis)
+                </dd>
+
+                <dt class="col-sm-3 fw-bold text-secondary">
+                    @Html.DisplayNameFor(model => model.PoidsColis)
+                </dt>
+                <dd class="col-sm-9">
+                    @Html.DisplayFor(model => model.PoidsColis) kg
+                </dd>
+
+                <dt class="col-sm-3 fw-bold text-secondary">
+                    @Html.DisplayNameFor(model => model.CodeColis)
+                </dt>
+                <dd class="col-sm-9">
+                    <span class="badge bg-primary">@Html.DisplayFor(model => model.CodeColis)</span>
+                </dd>
+
+                <dt class="col-sm-3 fw-bold text-secondary">
+                    @Html.DisplayNameFor(model => model.TypeColis)
+                </dt>
+                <dd class="col-sm-9">
+                    @Html.DisplayFor(model => model.TypeColis)
+                </dd>
+            </dl>
+        </div>
+        <div class="card-footer d-flex justify-content-between">
+            <a href="@Url.Action("Index")" class="btn btn-secondary">
+                ⬅️ Retour à la liste
+            </a>
+            <a href="@Url.Action("Edit", new { id = Model.IdColis })" class="btn btn-warning">
+                ✏️ Modifier
+            </a>
+        </div>
+    </div>
+</div>
+ 
+
+@*@model AspNetFoaD2025.Models.Colis
+
+    @{
+        ViewBag.Title = "Details";
+    }
+
+    <h2>Details</h2>
+
+    <div>
+        <h4>Colis</h4>
+        <hr />
+        <dl class="dl-horizontal">
+            <dt>
+                @Html.DisplayNameFor(model => model.LibelleColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.LibelleColis)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.DescriptionColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.DescriptionColis)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.PoidsColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.PoidsColis)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.CodeColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.CodeColis)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.TypeColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.TypeColis)
+            </dd>
+
+        </dl>
+    </div>
+    <p>
+        @Html.ActionLink("Edit", "Edit", new { id = Model.IdColis }) |
+        @Html.ActionLink("Back to List", "Index")
+    </p>*@

@@ -1,0 +1,120 @@
+﻿@model AspNetFoaD2025.Models.UserColis
+
+@{
+    ViewBag.Title = "Détails de l'utilisateur colis";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg rounded-3">
+        <div class="card-header bg-primary text-white">
+            <h3 class="mb-0">ℹ️ Détails de l'utilisateur colis</h3>
+        </div>
+        <div class="card-body">
+            <div class="mb-3">
+                <strong>@Html.DisplayNameFor(model => model.NomUserColis):</strong> @Html.DisplayFor(model => model.NomUserColis)
+            </div>
+            <div class="mb-3">
+                <strong>@Html.DisplayNameFor(model => model.PrenomUserColis):</strong> @Html.DisplayFor(model => model.PrenomUserColis)
+            </div>
+            <div class="mb-3">
+                <strong>@Html.DisplayNameFor(model => model.EmailUserColis):</strong> @Html.DisplayFor(model => model.EmailUserColis)
+            </div>
+            <div class="mb-3">
+                <strong>@Html.DisplayNameFor(model => model.AdresseUserColis):</strong> @Html.DisplayFor(model => model.AdresseUserColis)
+            </div>
+            <div class="mb-3">
+                <strong>@Html.DisplayNameFor(model => model.StatutUserColis):</strong> @Html.DisplayFor(model => model.StatutUserColis)
+            </div>
+            <div class="mb-3">
+                <strong>@Html.DisplayNameFor(model => model.CniUserColis):</strong> @Html.DisplayFor(model => model.CniUserColis)
+            </div>
+            <div class="mb-3">
+                <strong>@Html.DisplayNameFor(model => model.TelUserColis):</strong> @Html.DisplayFor(model => model.TelUserColis)
+            </div>
+
+            <div class="d-flex justify-content-between mt-4">
+                <a href="@Url.Action("Index", "UserColis")" class="btn btn-secondary">
+                    ⬅ Retour à la liste
+                </a>
+                <a href="@Url.Action("Edit", new { id = Model.IdUserColis })" class="btn btn-primary">
+                    ✏️ Modifier
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+ 
+@*@model AspNetFoaD2025.Models.UserColis
+
+    @{
+        ViewBag.Title = "Details";
+    }
+
+    <h2>Details</h2>
+
+    <div>
+        <h4>UserColis</h4>
+        <hr />
+        <dl class="dl-horizontal">
+            <dt>
+                @Html.DisplayNameFor(model => model.NomUserColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.NomUserColis)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.PrenomUserColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.PrenomUserColis)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.EmailUserColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.EmailUserColis)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.AdresseUserColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.AdresseUserColis)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.StatutUserColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.StatutUserColis)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.CniUserColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.CniUserColis)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.TelUserColis)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.TelUserColis)
+            </dd>
+
+        </dl>
+    </div>
+    <p>
+        @Html.ActionLink("Edit", "Edit", new { id = Model.IdUserColis }) |
+        @Html.ActionLink("Back to List", "Index")
+    </p>*@

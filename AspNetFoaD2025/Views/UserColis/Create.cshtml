@@ -1,0 +1,165 @@
+﻿@model AspNetFoaD2025.Models.UserColis
+
+@{
+    ViewBag.Title = "Créer un utilisateur colis";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg rounded-3">
+        <div class="card-header bg-primary text-white">
+            <h3 class="mb-0">➕ Ajouter un utilisateur colis</h3>
+        </div>
+        <div class="card-body">
+            @using (Html.BeginForm("Create", "UserColis", FormMethod.Post))
+            {
+                @Html.AntiForgeryToken()
+                @Html.ValidationSummary(true, "", new { @class = "alert alert-danger" })
+
+                <div class="mb-3">
+                    @Html.LabelFor(model => model.NomUserColis, new { @class = "form-label fw-bold" })
+                    @Html.TextBoxFor(model => model.NomUserColis, new { @class = "form-control", placeholder = "Entrez le nom" })
+                    @Html.ValidationMessageFor(model => model.NomUserColis, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="mb-3">
+                    @Html.LabelFor(model => model.PrenomUserColis, new { @class = "form-label fw-bold" })
+                    @Html.TextBoxFor(model => model.PrenomUserColis, new { @class = "form-control", placeholder = "Entrez le prénom" })
+                    @Html.ValidationMessageFor(model => model.PrenomUserColis, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="mb-3">
+                    @Html.LabelFor(model => model.EmailUserColis, new { @class = "form-label fw-bold" })
+                    @Html.TextBoxFor(model => model.EmailUserColis, new { @class = "form-control", placeholder = "exemple@email.com", type = "email" })
+                    @Html.ValidationMessageFor(model => model.EmailUserColis, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="mb-3">
+                    @Html.LabelFor(model => model.AdresseUserColis, new { @class = "form-label fw-bold" })
+                    @Html.TextBoxFor(model => model.AdresseUserColis, new { @class = "form-control", placeholder = "Adresse complète" })
+                    @Html.ValidationMessageFor(model => model.AdresseUserColis, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="mb-3">
+                    @Html.LabelFor(model => model.StatutUserColis, new { @class = "form-label fw-bold" })
+                    @Html.TextBoxFor(model => model.StatutUserColis, new { @class = "form-control", placeholder = "Actif / Inactif" })
+                    @Html.ValidationMessageFor(model => model.StatutUserColis, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="mb-3">
+                    @Html.LabelFor(model => model.CniUserColis, new { @class = "form-label fw-bold" })
+                    @Html.TextBoxFor(model => model.CniUserColis, new { @class = "form-control", placeholder = "Numéro CNI" })
+                    @Html.ValidationMessageFor(model => model.CniUserColis, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="mb-3">
+                    @Html.LabelFor(model => model.TelUserColis, new { @class = "form-label fw-bold" })
+                    @Html.TextBoxFor(model => model.TelUserColis, new { @class = "form-control", placeholder = "Numéro de téléphone", type = "tel" })
+                    @Html.ValidationMessageFor(model => model.TelUserColis, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="d-flex justify-content-between">
+                    <a href="@Url.Action("Index", "UserColis")" class="btn btn-secondary">
+                        ⬅ Retour à la liste
+                    </a>
+                    <button type="submit" class="btn btn-success">
+                        ✅ Créer
+                    </button>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+}
+ 
+
+@*@model AspNetFoaD2025.Models.UserColis
+
+    @{
+        ViewBag.Title = "Create";
+    }
+
+    <h2>Create</h2>
+
+
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+
+        <div class="form-horizontal">
+            <h4>UserColis</h4>
+            <hr />
+            @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+            <div class="form-group">
+                @Html.LabelFor(model => model.NomUserColis, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.NomUserColis, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.NomUserColis, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.PrenomUserColis, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.PrenomUserColis, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.PrenomUserColis, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.EmailUserColis, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.EmailUserColis, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.EmailUserColis, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.AdresseUserColis, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.AdresseUserColis, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.AdresseUserColis, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.StatutUserColis, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.StatutUserColis, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.StatutUserColis, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.CniUserColis, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.CniUserColis, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.CniUserColis, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.TelUserColis, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.TelUserColis, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.TelUserColis, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                <div class="col-md-offset-2 col-md-10">
+                    <input type="submit" value="Create" class="btn btn-default" />
+                </div>
+            </div>
+        </div>
+    }
+
+    <div>
+        @Html.ActionLink("Back to List", "Index")
+    </div>
+
+    @section Scripts {
+        @Scripts.Render("~/bundles/jqueryval")
+    }*@
