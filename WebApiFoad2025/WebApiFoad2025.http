@@ -1,0 +1,6 @@
+@WebApiFoad2025_HostAddress = http://localhost:5262
+
+GET {{WebApiFoad2025_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

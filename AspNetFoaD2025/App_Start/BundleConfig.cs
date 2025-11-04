@@ -26,6 +26,7 @@ namespace AspNetFoaD2025
                       "~/Content/bootstrap.css",
                       "~/Content/PagedList.css",
                       "~/Content/site.css"));
+        
         }
     }
 }

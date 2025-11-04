@@ -1,0 +1,10 @@
+﻿namespace WebApiFoad2025.Models.Register
+{
+    public class TokenModel
+    {
+
+        public string? AccesToken { get; set; }
+
+        public string? RefreshToken { get; set; }
+    }
+}

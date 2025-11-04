@@ -5,7 +5,7 @@
 }
 
 <div class="container">
-    <h2>Liste des Colis</h2>
+
 
     <!-- Affichage du message de succès -->
     @if (TempData["SuccessMessage"] != null)
@@ -28,6 +28,7 @@
             </div>
         }
     </div>
+    <h2>Liste des Colis</h2>
 
     <p>
         @Html.ActionLink("➕ Ajouter un Colis", "Create", null, new { @class = "btn btn-success mb-3" })

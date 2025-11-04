@@ -7,6 +7,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNetMvcFoaD2025", "AspNet
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNetWebFormFoaD2025", "AspNetWebFormFoaD2025\AspNetWebFormFoaD2025.csproj", "{A61E1C60-B376-4CEB-83B8-8C8545EB14F8}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApiFoad2025", "WebApiFoad2025\WebApiFoad2025.csproj", "{FB0C8985-09B7-41A1-A6D4-E48B57433728}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoggerServices", "LoggerServices\LoggerServices.csproj", "{959282A7-9AE7-4C90-AEFB-13BEA7E47E24}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +25,14 @@ Global
 		{A61E1C60-B376-4CEB-83B8-8C8545EB14F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A61E1C60-B376-4CEB-83B8-8C8545EB14F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A61E1C60-B376-4CEB-83B8-8C8545EB14F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB0C8985-09B7-41A1-A6D4-E48B57433728}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB0C8985-09B7-41A1-A6D4-E48B57433728}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB0C8985-09B7-41A1-A6D4-E48B57433728}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB0C8985-09B7-41A1-A6D4-E48B57433728}.Release|Any CPU.Build.0 = Release|Any CPU
+		{959282A7-9AE7-4C90-AEFB-13BEA7E47E24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{959282A7-9AE7-4C90-AEFB-13BEA7E47E24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{959282A7-9AE7-4C90-AEFB-13BEA7E47E24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{959282A7-9AE7-4C90-AEFB-13BEA7E47E24}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
